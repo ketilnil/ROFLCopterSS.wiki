@@ -1,3 +1,3 @@
 Example screenshot...
 
-![picture](screenshot.png)
+![picture](https://github.com/ketilnil/ROFLCopterSS/blob/master/screenshot.png?raw=true)
